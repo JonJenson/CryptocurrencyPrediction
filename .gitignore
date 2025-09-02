@@ -1,5 +1,38 @@
+# Data files
 *.csv
 *.h5
 *.hdf5
-weights/*
+weights/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Model checkpoints and logs
+*.hdf5
+*.h5
+*.csv
+logs/
+checkpoints/
+
+# Data directories
+data/
+result/
 
